@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, i'm hib
 
 <!--
 **xhib1110011/xhib1110011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
